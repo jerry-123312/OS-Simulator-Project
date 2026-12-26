@@ -80,8 +80,8 @@
 
 - **使用工具：** Claude、ChatGPT
 - **用途：** Claude 協助撰寫和修改程式（包含等待佇列、Semaphore、Deadlock 實驗和 MLQ 的修正）、設計測試案例、實測和整理 README。ChatGPT 協助檢查並提供修改建議。
-- **自行修改： 決定要加入的功能（等待佇列、Semaphore、Deadlock 實驗），依課程內容選定排程演算法，並自行上傳 GitHub、設定 GitHub Pages。 
-自行驗證： 在 GitHub Pages 上操作五個模組，確認 MLQ 搶先、Mutex 結果為 2、Semaphore 阻塞與喚醒、Banker Request 的結果正確。
+- **自行修改：** 決定要加入的功能（等待佇列、Semaphore、Deadlock 實驗），依課程內容選定排程演算法，並自行上傳 GitHub、設定 GitHub Pages。 
+- **自行驗證：** 在 GitHub Pages 上操作五個模組，確認 MLQ 搶先、Mutex 結果為 2、Semaphore 阻塞與喚醒、Banker Request 的結果正確。
 
 ## 7. 參考資料
 
