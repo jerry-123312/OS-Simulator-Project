@@ -91,8 +91,8 @@
   - Task 1：六種排程可執行並顯示 Gantt Chart；基本範例的平均等待時間為 FCFS 5.75、SJF 5.25、RR（q=2）9.75、Priority 5.25、MLQ（q=2）5.00、MLFQ（q=2）9.25。
   - Task 2：無鎖時 counter = 1，Mutex 時 counter = 2；Semaphore 的阻塞與喚醒、Deadlock 的兩種拿鎖順序結果正確。
   - Task 3：Reference String 為 7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1、3 Frames 時，FIFO 15、LRU 12、Clock 14、Optimal 9 次 Page Fault。
-  - Task 4：預設安全範例的 Safe Sequence 為 P1→P3→P4→P0→P2，並測試資源請求。
-  - Task 5：預設資料下 First Fit 成功 3 個、Best Fit 4 個、Worst Fit 3 個。
+  - Task 4：預設安全範例的 Safe Sequence 為 P1→P3→P4→P0→P2；P1 請求 1 0 0 可立即核准；不安全範例顯示 Unsafe State。
+  - Task 5：預設資料下 First Fit 成功 3 個、Best Fit 4 個、Worst Fit 3 個；First Fit 與 Worst Fit 配置失敗的程序標示為外部碎裂。
 
 ## 7. 參考資料
 
