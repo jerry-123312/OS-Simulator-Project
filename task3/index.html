@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Task 3 Page Replacement</title><link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="style.css"></head><body>
+<nav><b>Page Replacement ／ 頁面置換</b><a href="../index.html">← 返回首頁</a></nav>
+<main>
+<section class="card hero"><span class="eyebrow">MODULE 03 · MEMORY</span><h1>Page Replacement</h1><p>虛擬記憶體實驗室｜追蹤 Reference String，觀察 FIFO、LRU、Clock 與 Optimal 如何管理有限的 Frame。</p></section>
+<section class="card"><h2>01 / Virtual Memory Explorer</h2>
+<p>預設：<select id="preset"><option value="7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1|3">教科書（FIFO≠LRU）</option><option value="1 2 3 4 1 2 5 1 2 3 4 5|3">Belady 案例</option><option value="1 1 1 1 1|2">重複頁面</option></select></p>
+<p>Reference String：<input id="refs" class="wide" value="7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1"> Frame 數：<input id="frames" type="number" min="1" max="10" value="3" style="width:70px"></p>
+<button id="run">載入／重新模擬</button><button id="play">▶ 播放</button><button id="pause" class="sec">⏸ 暫停</button><button id="next" class="sec">下一步</button><button id="reset" class="sec">重設</button><button id="find" class="sec">找出 FIFO≠LRU 案例</button><button id="belady" class="sec">Frame 數比較圖</button>
+<p id="msg" style="color:#f87171"></p><p id="cur"></p></section>
+<section class="grid memory-grid"><div class="card memory-panel" id="fifo"></div><div class="card memory-panel" id="lru"></div><div class="card memory-panel" id="clock"></div><div class="card memory-panel" id="optimal"></div></section>
+<section class="card"><h2>02 / 四種策略分析與比較</h2><p id="analysis"></p><div class="wrap"><table id="bt"></table></div><div class="wrap" id="sweepwrap" hidden><table id="sweep"></table></div></section>
+</main><script src="script.js"></script></body></html>

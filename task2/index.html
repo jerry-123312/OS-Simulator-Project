@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Task 2 Process Synchronization</title><link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="style.css"></head><body>
+<nav><b>Process Synchronization ／ 程序同步</b><a href="../index.html">← 返回首頁</a></nav>
+<main>
+<section class="card hero"><span class="eyebrow">MODULE 02 · CONCURRENCY</span><h1>Process Synchronization</h1><p>程序同步實驗室｜控制 Thread 交錯執行，理解 Race Condition、Lost Update 與 Mutex。</p></section>
+<section class="card"><h2>01 / Race Condition 控制台</h2>
+模式：<select id="mode"><option value="nolock">No Lock（無鎖）</option><option value="mutex">Mutex</option></select>
+<button id="s1" style="background:#60a5fa">執行 T1 下一步</button><button id="s2" style="background:#fbbf24">執行 T2 下一步</button><button id="reset" class="sec">重設</button><br>
+<button id="auto1" class="sec">自動重現 Lost Update</button><button id="auto2" class="sec">自動正確同步（Mutex）</button>
+<p>自訂執行順序（1=T1、2=T2）：<input id="seq" class="wide" value="1 2 1 2 1 2"> <button id="runseq">播放順序</button><button id="pause" class="sec">暫停</button></p></section>
+<section class="grid">
+<div class="card stat"><span id="lock" style="font-size:3em">🔓</span><p id="lockinfo">Lock：未上鎖</p><div id="holder"></div><p>等待佇列：<span id="wq">（空）</span></p><h3>共享 counter</h3><b id="counter" style="font-size:3em;color:#2dd4bf">0</b></div>
+<div class="card" id="t1"></div><div class="card" id="t2"></div></section>
+<section class="card"><h2>02 / 原理與即時說明</h2><p id="explain"></p><p id="compare" class="mut"></p></section>
+<section class="card"><h2>03 / 執行時間軸與歷史紀錄</h2><div class="wrap"><table id="tl"></table></div></section>
+
+<section class="card"><h2>04 / Semaphore：Producer–Consumer</h2><p class="mut">Buffer 有 4 格。每按一次執行一個指令；semaphore 為 0 時，wait 會讓該角色進入佇列，直到對方 signal。</p>
+<button id="pp">Producer 下一步</button><button id="cc">Consumer 下一步</button><button id="pr" class="sec">Producer 做完一輪</button><button id="cr" class="sec">Consumer 做完一輪</button><button id="pcreset" class="sec">重設</button>
+<div id="pcbuffer" class="pc-buffer"></div><div id="sems" class="grid"></div><div class="grid" id="actors"></div><p id="pcstatus" class="sync-callout"></p><div id="pclog" class="pc-log"></div></section>
+<section class="card"><h2>05 / Deadlock 死結實驗</h2><p class="mut">兩個 Thread 都需要 Lock A 和 Lock B。切換拿鎖順序，比較會不會卡死。</p>
+拿鎖順序：<select id="dmode"><option value="opposite">相反（T1 先 A，T2 先 B）</option><option value="same">相同（兩者都先 A）</option></select>
+<button id="d1">T1 下一步</button><button id="d2">T2 下一步</button><button id="dauto" class="sec">自動示範</button><button id="dreset" class="sec">重設</button>
+<div class="grid" id="dview"></div><p id="dmsg" class="sync-callout"></p></section>
+</main><script src="script.js"></script><script src="extra.js"></script></body></html>

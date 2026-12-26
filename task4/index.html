@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Task 4 Deadlock & Banker’s Algorithm</title><link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="style.css"></head><body>
+<nav><b>Deadlock & Banker’s Algorithm ／ 死結與銀行家演算法</b><a href="../index.html">← 返回首頁</a></nav><main>
+<section class="card hero"><span class="eyebrow">MODULE 04 · DEADLOCK</span><h1>Deadlock & Banker’s Algorithm</h1><p>死結避免實驗室｜利用 Allocation、Max 與 Available 資源矩陣，判斷系統是否處於安全狀態，並檢查新的資源請求。</p></section>
+<section class="card"><h2>01 / 系統資源設定</h2><p class="mut">每一列代表一個 Process；每一欄代表一種資源。數字以空白或逗號分隔，三個矩陣的欄數必須一致。</p><p>範例：<select id="preset"><option value="default">經典安全案例</option><option value="unsafe">不安全案例</option></select></p>
+<div class="matrix-grid"><label>Available（可用資源）<textarea id="available" rows="2">3 3 2</textarea></label><label>Allocation（已分配矩陣）<textarea id="allocation" rows="6">0 1 0
+2 0 0
+3 0 2
+2 1 1
+0 0 2</textarea></label><label>Max（最大需求矩陣）<textarea id="max" rows="6">7 5 3
+3 2 2
+9 0 2
+2 2 2
+4 3 3</textarea></label></div>
+<button id="check">執行安全性檢查</button><button id="reset" class="sec">恢復範例</button><p id="msg" role="status"></p></section>
+<section class="card"><h2>02 / 安全性檢查結果</h2><div id="status" class="callout">尚未執行檢查。</div><p id="sequence"></p><div class="wrap"><table id="steps"></table></div></section>
+<section class="card"><h2>03 / 資源請求測試</h2><p class="mut">輸入一個 Process 的額外資源需求。系統會先檢查 Request ≤ Need、Request ≤ Available，再暫時分配並執行安全性演算法。</p><p>Process：<select id="process"><option>P0</option><option>P1</option><option>P2</option><option>P3</option><option>P4</option></select> Request：<input id="request" value="1 0 2" class="wide" aria-label="資源請求"></p><button id="try">測試資源請求</button><div id="requestResult" class="callout">請先載入資料並執行安全性檢查。</div></section>
+<section class="card"><h2>04 / 核心觀念</h2><ul class="feature-list"><li>Need = Max − Allocation</li><li>Work 初始值為 Available</li><li>找到 Need ≤ Work 的 Process 才能完成</li><li>完成後 Work += Allocation</li><li>所有 Process 都能完成，才是 Safe State</li><li>不安全狀態不等於已經發生 Deadlock</li></ul></section></main><script src="script.js"></script></body></html>

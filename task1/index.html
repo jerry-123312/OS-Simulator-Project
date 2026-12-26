@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Task 1 CPU Scheduling</title><link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="style.css"></head><body>
+<nav><b>CPU Scheduling ／ CPU 排程</b><a href="../index.html">← 返回首頁</a></nav>
+<main>
+<section class="card hero"><span class="eyebrow">MODULE 01 · PROCESSOR</span><h1>CPU Scheduling</h1><p>CPU 排程實驗室｜調整程序抵達時間與執行時間，觀察不同演算法如何分配 CPU。</p></section>
+<section class="card"><h2>01 / 輸入 Process</h2>
+<p>預設範例：<select id="preset"><option value="basic">基本（4 個）</option><option value="idle">含 CPU Idle</option><option value="tie">同時抵達</option><option value="single">單一 Process</option></select>
+演算法：<select id="algo"><option>FCFS</option><option>SJF</option><option>RR</option><option value="PRIORITY">Priority（優先權，非搶先式）</option><option value="MLQ">Multilevel Queue（多層佇列）</option><option value="MLFQ">Multilevel Feedback Queue（多層回饋佇列）</option></select>
+Time Quantum（RR／MLQ／MLFQ 使用）：<input id="q" type="number" min="1" value="2"></p>
+<div class="wrap"><table id="pt"></table></div>
+<button id="add" class="sec">＋ 新增 Process</button><button id="run">執行模擬</button>
+<p id="msg" style="color:#f87171"></p>
+<p class="mut">MLQ Queue 欄位指定固定佇列：Q1 高、Q2 中、Q3 低。規則：FCFS 依抵達順序；SJF 為非搶先式；RR 使用 FIFO Ready Queue；Priority 為非搶先式，數字越小優先權越高；MLQ 使用固定三層佇列（Q1 用 RR q、Q2 用 RR 2q、Q3 用 FCFS），高層可搶先低層；MLFQ 使用三層回饋佇列，時間片用完會降層。</p></section>
+<section class="card"><div class="section-head"><h2>02 / 排程過程視覺化</h2><small>GANTT TIMELINE · READY QUEUE</small></div>
+<button id="play">▶ 播放</button><button id="pause" class="sec">⏸ 暫停</button><button id="next" class="sec">下一步</button><button id="replay" class="sec">重新播放</button> <span id="stepno" class="mut"></span>
+<p>CPU 執行中：<b id="cur">—</b></p><p>Ready Queue：<span id="rq">—</span></p><p>排程原因：<span id="why" class="mut">—</span></p>
+<div class="gantt-wrap"><div id="ganttAxis" class="gantt-axis" aria-label="甘特圖時間刻度"></div><div id="gantt"></div></div></section>
+<section class="card"><h2>03 / 執行結果</h2><div class="grid" id="stats"></div><div class="wrap"><table id="rt"></table></div></section>
+<section class="card"><h2>04 / 六種演算法比較</h2><div class="wrap"><table id="cmp"></table></div><p id="best"></p></section>
+</main><script src="script.js"></script></body></html>
