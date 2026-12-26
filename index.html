@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Operating System Laboratory：以互動模擬理解 CPU 排程、程序同步、頁面置換、死結避免與連續記憶體配置。">
+  <title>Operating System Laboratory｜互動式作業系統實驗室</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<nav><b>◈ OS LAB / INTERACTIVE SYSTEMS</b><div><a href="#tasks">五大實驗模組</a><a href="#about">專題特色</a><a href="task1/index.html">01 CPU</a><a href="task2/index.html">02 Sync</a><a href="task3/index.html">03 Page</a><a href="task4/index.html">04 Deadlock</a><a href="task5/index.html">05 Memory</a></div></nav>
+<main>
+  <section class="card hero">
+    <span class="eyebrow">OPERATING SYSTEM · INTERACTIVE LAB</span>
+    <h1>把作業系統原理，<br>變成看得見的實驗。</h1>
+    <p>透過五個可操作、可逐步播放的視覺化模擬器，探索 CPU 排程、程序同步、頁面置換、死結避免與連續記憶體配置，從操作過程理解作業系統如何管理有限資源。</p>
+    <div><a class="btn" href="#tasks">開始探索　↓</a></div>
+  </section>
+  <section id="tasks" class="module-grid" aria-label="五個互動模擬器">
+    <article class="card task-card"><span class="task-no">MODULE 01 · PROCESSOR</span><h2>CPU Scheduling</h2><p class="zh">CPU 排程</p><p class="mut">比較 FCFS、SJF、RR、Priority、MLQ 與 MLFQ。觀察 Ready Queue、Gantt Chart、等待時間與 CPU 使用率，理解不同排程策略的取捨。</p><a class="btn" href="task1/index.html">進入排程實驗　↗</a></article>
+    <article class="card task-card"><span class="task-no">MODULE 02 · CONCURRENCY</span><h2>Process Synchronization</h2><p class="zh">程序同步</p><p class="mut">親手安排兩個 Thread 的 LOAD、ADD、STORE，重現 Lost Update，用 Mutex 保護 Critical Section，再挑戰 Semaphore 與 Deadlock 實驗。</p><a class="btn" href="task2/index.html">進入同步實驗　↗</a></article>
+    <article class="card task-card"><span class="task-no">MODULE 03 · MEMORY</span><h2>Page Replacement</h2><p class="zh">頁面置換</p><p class="mut">逐步追蹤 FIFO、LRU、Clock 與 Optimal 的 Frame 變化，辨識 Page Hit、Page Fault、Reference Bit 與被置換頁面。</p><a class="btn" href="task3/index.html">進入記憶體實驗　↗</a></article>
+    <article class="card task-card"><span class="task-no">MODULE 04 · DEADLOCK</span><h2>Deadlock & Banker’s Algorithm</h2><p class="zh">死結與銀行家演算法</p><p class="mut">輸入 Allocation、Max 與 Available，執行安全性檢查，找出 Safe Sequence，並測試資源請求是否會讓系統進入不安全狀態。</p><a class="btn" href="task4/index.html">進入死結實驗　↗</a></article>
+    <article class="card task-card"><span class="task-no">MODULE 05 · MEMORY</span><h2>Memory Allocation</h2><p class="zh">連續記憶體配置</p><p class="mut">比較 First Fit、Best Fit、Worst Fit，觀察 Process 如何占用記憶體區塊、剩餘連續空間，以及配置失敗時是否因外部碎裂造成。</p><a class="btn" href="task5/index.html">進入記憶體配置　↗</a></article>
+  </section>
+  <section id="about" class="card">
+    <span class="eyebrow">LEARN BY EXPERIMENT</span><h2>不只看結果，也看每一步為什麼發生。</h2>
+    <ul class="feature-list"><li>逐步執行與自動播放，掌握演算法流程</li><li>可修改輸入參數，重複進行不同實驗</li><li>決策原因、執行歷史與統計結果同步呈現</li><li>五個模組採一致介面，支援桌面與手機</li><li>原生 HTML、CSS、JavaScript，可部署於 GitHub Pages</li><li>附 Node.js 自動測試，協助驗證核心邏輯</li></ul>
+  </section>
+  <footer>OPERATING SYSTEM LABORATORY · CPU SCHEDULING / SYNCHRONIZATION / PAGE REPLACEMENT / DEADLOCK / MEMORY ALLOCATION</footer>
+</main>
+<script src="assets/js/main.js"></script>
+</body></html>
