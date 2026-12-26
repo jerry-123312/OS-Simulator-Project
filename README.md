@@ -80,8 +80,19 @@
 
 - **使用工具：** Claude、ChatGPT
 - **用途：** Claude 協助撰寫和修改程式（包含等待佇列、Semaphore、Deadlock 實驗和 MLQ 的修正）、設計測試案例、實測和整理 README。ChatGPT 協助檢查並提供修改建議。
-- **自行修改：** 決定要加入的功能（等待佇列、Semaphore、Deadlock 實驗），依課程內容選定排程演算法，並自行上傳 GitHub、設定 GitHub Pages。 
-- **自行驗證：** 在 GitHub Pages 上操作五個模組，確認 MLQ 搶先、Mutex 結果為 2、Semaphore 阻塞與喚醒、Banker Request 的結果正確。
+- **自行修改：**
+  - 對照作業規格，決定專案的修改方向。
+  - 選定在 Task 2 加入鎖持有者動畫與等待佇列、Semaphore 版 Producer–Consumer，以及 Deadlock 實驗。
+  - 依課程教過的排程演算法調整 Task 1：FCFS、SJF、RR、Priority、MLQ、MLFQ。
+  - 加入 Banker's Algorithm 與記憶體配置模組，並將模組整理為五個。
+  - 自行將專案分次上傳 GitHub，並設定 GitHub Pages。
+- **自行驗證：** 在 GitHub Pages 上逐一操作五個模組：
+  - 首頁：五個模組入口與返回首頁連結正常。
+  - Task 1：六種排程可執行並顯示 Gantt Chart；基本範例 FCFS 平均等待 5.75、SJF 5.25，MLQ（q=2）為 5.00。
+  - Task 2：無鎖時 counter = 1，Mutex 時 counter = 2；Semaphore 的阻塞與喚醒、Deadlock 的兩種拿鎖順序結果正確。
+  - Task 3：預設教科書序列、3 Frames 時，FIFO 15、LRU 12、Clock 14、Optimal 9 次 Page Fault。
+  - Task 4：預設安全範例的 Safe Sequence 為 P1→P3→P4→P0→P2，並測試資源請求。
+  - Task 5：預設資料下 First Fit 成功 3 個、Best Fit 4 個、Worst Fit 3 個。
 
 ## 7. 參考資料
 
