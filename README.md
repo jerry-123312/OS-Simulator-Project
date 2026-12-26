@@ -2,7 +2,7 @@
 
 用 HTML、CSS 和原生 JavaScript 做的五個作業系統模擬器。可以自己輸入資料，一步一步看排程、同步和記憶體管理怎麼運作。
 
-**GitHub Pages 網址：** `https://<你的 GitHub 帳號>.github.io/OS-Simulator-Project/`
+**GitHub Pages 網址：** `https://jerry-123312.github.io/OS-Simulator-Project/`
 
 不需要後端或資料庫，也沒有引用外部 JavaScript 套件。Node.js 只用來跑測試。
 
